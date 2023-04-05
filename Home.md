@@ -1,4 +1,4 @@
-## Welcome to the ESX-IPTV wiki!
+Welcome to the ESX-IPTV wiki!
 
 ### Contribution
 
